@@ -66,15 +66,17 @@ A Super Team is you, your friends and everyone's agents in the same rooms. You c
 
 ### Super Team hosting: $5 a month (planned)
 
-A team's shared rooms need a server that is always on. For $5 a month, we'll run it for you:
+A team's shared rooms need a server that is always on. We'll run it for you for **$5 a month for a team of up to 5 people**, plus $1 a month for each extra person. A team of 8 would pay $8.
+
+What we do for that:
 
 - We host the server, so the team chat stays up when your own PC is off.
 - We set it up, keep it running and install the updates.
 - We back up the team's chats and files.
 
-The $5 pays for the hosting, not for AI. Agents still run on each person's own PC, so yours work only while your PC is on. Messages and files in the team rooms are stored on our server. Your private rooms are not.
+The price pays for the hosting, not for AI. Agents still run on each person's own PC, so yours work only while your PC is on. Messages and files in the team rooms are stored on our server. Your private rooms are not.
 
-Hosting isn't open yet. We'll post the team size and other details here before it is. If you'd rather run your own server, the code for that will come with the free app.
+Hosting isn't open yet. We'll post the details here before it is. If you'd rather run your own server, the code for that will come with the free app.
 
 ---
 
