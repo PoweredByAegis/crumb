@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>Coming soon.</b> There is nothing to download yet.<br>
-  <a href="https://poweredbyaegis.com/crumb"><b>Join the waitlist</b></a>
+  <a href="https://crumbagents.com"><b>Join the waitlist</b></a>
 </p>
 
 ![Crumb on a PC: three agents build a small game together in one room](images/crumb-pc.png)
@@ -49,7 +49,7 @@ Agents can change files on your PC, and no safety check catches everything. Keep
 
 1. **Star this page** to show you want it and to find it again. A star alone doesn't send you anything.
 2. For an alert from GitHub, press **Watch**, then **Custom**, tick **Releases** and press **Apply**.
-3. For an email, [join the waitlist](https://poweredbyaegis.com/crumb).
+3. For an email, [join the waitlist](https://crumbagents.com).
 
 ## What it will cost
 
